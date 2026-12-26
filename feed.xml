@@ -17,9 +17,372 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Dec 31: Welcome (prototype)</title>
+      <description>Welcome to the December 31 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</description>
+      <itunes:summary>Welcome to the December 31 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-9c87a965-0805-4cfd-9d6d-33a3cfd6f48f.mp3" length="544868" type="audio/mpeg"/>
+      <guid isPermaLink="false">005b595f-208d-4f9c-937b-6d1f192ee207</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:50 +0000</pubDate>
+      <itunes:duration>32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 31: Ernest John Moeran (born 1894)</title>
+      <description>Ernest John Moeran (born 1894), December 31. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</description>
+      <itunes:summary>Ernest John Moeran (born 1894), December 31. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-5dffab3e-eea3-4257-a228-b15ffb47b539.mp3" length="606692" type="audio/mpeg"/>
+      <guid isPermaLink="false">7aba1726-43ea-4286-9ba7-5cc6e0e7c816</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:40 +0000</pubDate>
+      <itunes:duration>36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 31: Jennifer Higdon (born 1962)</title>
+      <description>Jennifer Higdon (born 1962), December 31. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</description>
+      <itunes:summary>Jennifer Higdon (born 1962), December 31. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-dbc2a578-949e-43ee-97d2-b843e0b09d3a.mp3" length="830948" type="audio/mpeg"/>
+      <guid isPermaLink="false">cec986c6-cc6f-4a0c-b494-c6d269bce041</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:30 +0000</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 31: Halina Czerny-Stefańska (born 1922)</title>
+      <description>Halina Czerny-Stefańska (born 1922), December 31. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</description>
+      <itunes:summary>Halina Czerny-Stefańska (born 1922), December 31. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-d51cc3f4-3543-4e35-b31f-b6ea9c0019ca.mp3" length="693860" type="audio/mpeg"/>
+      <guid isPermaLink="false">818d5b85-a260-4a04-81a1-f2d53b2f615f</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:20 +0000</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 31: Closing (prototype)</title>
+      <description>Closing the December 31 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</description>
+      <itunes:summary>Closing the December 31 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-4681e4af-61c1-4378-9eaa-565c5f2d32f8.mp3" length="423908" type="audio/mpeg"/>
+      <guid isPermaLink="false">ce60ded9-da72-44a9-839e-6a1529562ac3</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:10 +0000</pubDate>
+      <itunes:duration>25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 30: Welcome (prototype)</title>
+      <description>Welcome to the December 30 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</description>
+      <itunes:summary>Welcome to the December 30 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-8760df83-7d31-4eeb-ba7d-621eca6de85f.mp3" length="519140" type="audio/mpeg"/>
+      <guid isPermaLink="false">fb97f55d-ae82-49a8-9682-2ca46f216fee</guid>
+      <pubDate>Sat, 26 Dec 2026 07:01:40 +0000</pubDate>
+      <itunes:duration>31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 30: Brahms&#x27;s Symphony No. 2 (1877)</title>
+      <description>Brahms&#x27;s Symphony No. 2 (1877), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</description>
+      <itunes:summary>Brahms&#x27;s Symphony No. 2 (1877), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-cb38fcf1-8621-4390-9417-6cfa1d41009b.mp3" length="738020" type="audio/mpeg"/>
+      <guid isPermaLink="false">a7194e85-cede-4ca6-b595-a98db81fa619</guid>
+      <pubDate>Sat, 26 Dec 2026 07:01:30 +0000</pubDate>
+      <itunes:duration>44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 30: Bruckner&#x27;s Symphony No. 7 (1884)</title>
+      <description>Bruckner&#x27;s Symphony No. 7 (1884), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</description>
+      <itunes:summary>Bruckner&#x27;s Symphony No. 7 (1884), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-14f2e399-0462-40b8-a788-bd8b21a681ee.mp3" length="699620" type="audio/mpeg"/>
+      <guid isPermaLink="false">eed99af4-cf20-46da-92f5-239b487e5472</guid>
+      <pubDate>Sat, 26 Dec 2026 07:01:20 +0000</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 30: Lehár&#x27;s The Merry Widow (1905)</title>
+      <description>Lehár&#x27;s The Merry Widow (1905), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</description>
+      <itunes:summary>Lehár&#x27;s The Merry Widow (1905), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-febc23c7-4814-4b0d-92b5-4be4fa39890d.mp3" length="697700" type="audio/mpeg"/>
+      <guid isPermaLink="false">d3f0ceb9-f9a0-4c55-9ca2-72515ec5d284</guid>
+      <pubDate>Sat, 26 Dec 2026 07:01:10 +0000</pubDate>
+      <itunes:duration>42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 30: Prokofiev&#x27;s The Love for Three Oranges (1921)</title>
+      <description>Prokofiev&#x27;s The Love for Three Oranges (1921), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</description>
+      <itunes:summary>Prokofiev&#x27;s The Love for Three Oranges (1921), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-4af1df0a-8b55-42ca-ad80-d404201536ba.mp3" length="762980" type="audio/mpeg"/>
+      <guid isPermaLink="false">29dd311a-001c-47e3-bcae-a56335bc2e07</guid>
+      <pubDate>Sat, 26 Dec 2026 07:01:00 +0000</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 30: Donizetti&#x27;s Maria Stuarda (1835)</title>
+      <description>Donizetti&#x27;s Maria Stuarda (1835), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</description>
+      <itunes:summary>Donizetti&#x27;s Maria Stuarda (1835), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-2770737e-941f-4d7e-be68-43c34ad802d5.mp3" length="829028" type="audio/mpeg"/>
+      <guid isPermaLink="false">48443e1e-be56-4b8a-9157-aba34b21344a</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:50 +0000</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 30: Dmitry Kabalevsky (born 1904)</title>
+      <description>Dmitry Kabalevsky (born 1904), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</description>
+      <itunes:summary>Dmitry Kabalevsky (born 1904), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-f501885e-176e-4387-9767-d4c65f8291f4.mp3" length="620900" type="audio/mpeg"/>
+      <guid isPermaLink="false">dcceb6ec-d6c4-45a6-9b65-0b668c3f5c5d</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:40 +0000</pubDate>
+      <itunes:duration>37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 30: Antonio Pappano (born 1959)</title>
+      <description>Antonio Pappano (born 1959), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</description>
+      <itunes:summary>Antonio Pappano (born 1959), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-84e21647-77b3-43bd-b4dc-6b75b14e7e01.mp3" length="814052" type="audio/mpeg"/>
+      <guid isPermaLink="false">684b3cae-3e8f-4434-b94c-25559446148f</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:30 +0000</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 30: Paavo Järvi (born 1962)</title>
+      <description>Paavo Järvi (born 1962), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</description>
+      <itunes:summary>Paavo Järvi (born 1962), December 30. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-58d447c5-d364-42f3-a8fa-564ddf764f40.mp3" length="790628" type="audio/mpeg"/>
+      <guid isPermaLink="false">a254e5c0-1db4-4488-8f5d-5558f213f25a</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:20 +0000</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 30: Closing (prototype)</title>
+      <description>Closing the December 30 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</description>
+      <itunes:summary>Closing the December 30 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4ApPT2xjxxuuHZgT0GywqL</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-840977d1-d7da-45ed-aa52-3ffa4e30a3bb.mp3" length="489188" type="audio/mpeg"/>
+      <guid isPermaLink="false">711a14bf-db0e-4119-be5e-4c925019fc3c</guid>
+      <pubDate>Sat, 26 Dec 2026 07:00:10 +0000</pubDate>
+      <itunes:duration>29</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 29: Welcome (prototype)</title>
+      <description>Welcome to the December 29 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</description>
+      <itunes:summary>Welcome to the December 29 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-29f0ae0e-e88c-4f15-a3ff-9daf5c6424b2.mp3" length="535652" type="audio/mpeg"/>
+      <guid isPermaLink="false">890b218a-b229-473b-9f6b-f298dd2fac13</guid>
+      <pubDate>Sat, 26 Dec 2026 05:01:00 +0000</pubDate>
+      <itunes:duration>32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 29: Debussy&#x27;s String Quartet (1893)</title>
+      <description>Debussy&#x27;s String Quartet (1893), December 29. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</description>
+      <itunes:summary>Debussy&#x27;s String Quartet (1893), December 29. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-c6b1fe9f-e0c7-41f0-ba6a-0018e7e484c8.mp3" length="809828" type="audio/mpeg"/>
+      <guid isPermaLink="false">8c00c090-209c-4367-8510-76130a0034f4</guid>
+      <pubDate>Sat, 26 Dec 2026 05:00:50 +0000</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 29: Pablo Casals (born 1876)</title>
+      <description>Pablo Casals (born 1876), December 29. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</description>
+      <itunes:summary>Pablo Casals (born 1876), December 29. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-0382b27f-ee1c-4a88-b581-e37f1ca501e2.mp3" length="771812" type="audio/mpeg"/>
+      <guid isPermaLink="false">76ea7147-d906-49d3-a91d-7432edd99ce2</guid>
+      <pubDate>Sat, 26 Dec 2026 05:00:40 +0000</pubDate>
+      <itunes:duration>46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 29: Lionel Tertis (born 1876)</title>
+      <description>Lionel Tertis (born 1876), December 29. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</description>
+      <itunes:summary>Lionel Tertis (born 1876), December 29. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-8f34e92d-8ac0-4fb0-96e6-2e2e7a4951b5.mp3" length="824420" type="audio/mpeg"/>
+      <guid isPermaLink="false">67e15848-1ad7-4ecf-aa18-5668dc4a4af0</guid>
+      <pubDate>Sat, 26 Dec 2026 05:00:30 +0000</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 29: Yves Nat (1890-1956)</title>
+      <description>Yves Nat (1890-1956), December 29. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</description>
+      <itunes:summary>Yves Nat (1890-1956), December 29. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-2feac018-6f08-46fc-bd45-5eb08a97d3ec.mp3" length="792548" type="audio/mpeg"/>
+      <guid isPermaLink="false">62bab8db-a59a-407d-b310-e97399307dda</guid>
+      <pubDate>Sat, 26 Dec 2026 05:00:20 +0000</pubDate>
+      <itunes:duration>48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 29: Closing (prototype)</title>
+      <description>Closing the December 29 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</description>
+      <itunes:summary>Closing the December 29 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-b0bbed43-abb9-4e4a-9036-3b2022bf91ff.mp3" length="569060" type="audio/mpeg"/>
+      <guid isPermaLink="false">af7495dc-a564-4d45-9893-9c80c7414195</guid>
+      <pubDate>Sat, 26 Dec 2026 05:00:10 +0000</pubDate>
+      <itunes:duration>34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 28: Welcome (prototype)</title>
+      <description>Welcome to the December 28 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</description>
+      <itunes:summary>Welcome to the December 28 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-3ab4f0e8-60e6-434d-9487-96bcefc3fd0e.mp3" length="595940" type="audio/mpeg"/>
+      <guid isPermaLink="false">778e89dd-c3e6-443e-ba31-91e6409022e1</guid>
+      <pubDate>Sat, 26 Dec 2026 03:01:10 +0000</pubDate>
+      <itunes:duration>35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 28: Christian Cannabich (baptized 1731)</title>
+      <description>Christian Cannabich (baptized 1731), December 28. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</description>
+      <itunes:summary>Christian Cannabich (baptized 1731), December 28. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-1b871580-bac5-43d9-b65d-bdff0f4d5db8.mp3" length="848612" type="audio/mpeg"/>
+      <guid isPermaLink="false">fc9e6a8e-fb4d-4529-803b-ba668b0815fb</guid>
+      <pubDate>Sat, 26 Dec 2026 03:01:00 +0000</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 28: Felicja Blumental (born 1908)</title>
+      <description>Felicja Blumental (born 1908), December 28. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</description>
+      <itunes:summary>Felicja Blumental (born 1908), December 28. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-d902d58a-7d21-4e44-acfd-e7ce05113fca.mp3" length="851300" type="audio/mpeg"/>
+      <guid isPermaLink="false">b954f4bf-9d7f-43a0-9064-5a86664c1cb7</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:50 +0000</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 28: Josef Hassid (born 1923)</title>
+      <description>Josef Hassid (born 1923), December 28. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</description>
+      <itunes:summary>Josef Hassid (born 1923), December 28. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-57fe54d9-b8f4-45d7-bf58-5f8e311f8399.mp3" length="821732" type="audio/mpeg"/>
+      <guid isPermaLink="false">6ebcec80-2252-4849-b730-5b518ed7e8a4</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:40 +0000</pubDate>
+      <itunes:duration>50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 28: Nigel Kennedy (born 1956)</title>
+      <description>Nigel Kennedy (born 1956), December 28. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</description>
+      <itunes:summary>Nigel Kennedy (born 1956), December 28. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-66ed081e-cbae-4472-a9cb-a02ea0c96b2a.mp3" length="860900" type="audio/mpeg"/>
+      <guid isPermaLink="false">0143544f-cc25-4e39-be91-f38327a3b426</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:30 +0000</pubDate>
+      <itunes:duration>52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 28: Roger Sessions (born 1896)</title>
+      <description>Roger Sessions (born 1896), December 28. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</description>
+      <itunes:summary>Roger Sessions (born 1896), December 28. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-3856f978-56e0-42f3-8f3b-ab7d99da0b07.mp3" length="842468" type="audio/mpeg"/>
+      <guid isPermaLink="false">86d1d353-6eeb-49ee-b976-45e50a452f4f</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:20 +0000</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 28: Closing (prototype)</title>
+      <description>Closing the December 28 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</description>
+      <itunes:summary>Closing the December 28 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-bd01e89f-4475-4a35-aa82-e5c65bb1e2c6.mp3" length="474980" type="audio/mpeg"/>
+      <guid isPermaLink="false">60ccde06-0dab-435a-9a0e-c0b9b8d6d55d</guid>
+      <pubDate>Sat, 26 Dec 2026 03:00:10 +0000</pubDate>
+      <itunes:duration>28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 27: Welcome (prototype)</title>
+      <description>Welcome to the December 27 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</description>
+      <itunes:summary>Welcome to the December 27 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-4832d45b-b543-43c2-920e-3faf573595d3.mp3" length="555620" type="audio/mpeg"/>
+      <guid isPermaLink="false">569dd922-6e96-4450-b8dd-c2a5b8b7e05a</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:50 +0000</pubDate>
+      <itunes:duration>33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 27: Chausson&#x27;s Poème (1896)</title>
+      <description>Chausson&#x27;s Poème (1896), December 27. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</description>
+      <itunes:summary>Chausson&#x27;s Poème (1896), December 27. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-30ab8bbb-7621-4143-a46f-050c4dda0321.mp3" length="779492" type="audio/mpeg"/>
+      <guid isPermaLink="false">0db3adfa-acb1-4ae5-b573-36e935dd6bf5</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:40 +0000</pubDate>
+      <itunes:duration>47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 27: Endre Szervánszky (born 1911)</title>
+      <description>Endre Szervánszky (born 1911), December 27. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</description>
+      <itunes:summary>Endre Szervánszky (born 1911), December 27. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-c569d81d-8db0-43ca-902b-0117577f75f9.mp3" length="810212" type="audio/mpeg"/>
+      <guid isPermaLink="false">90946075-3e79-4c48-9e09-1ca6370db75f</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:30 +0000</pubDate>
+      <itunes:duration>49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 27: Oscar Levant (born 1906)</title>
+      <description>Oscar Levant (born 1906), December 27. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</description>
+      <itunes:summary>Oscar Levant (born 1906), December 27. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-6537a55a-ffde-477c-89ac-b6b31a95bcf0.mp3" length="843620" type="audio/mpeg"/>
+      <guid isPermaLink="false">82fe07cc-debc-47af-9fe7-6d15ab206a30</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:20 +0000</pubDate>
+      <itunes:duration>51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Dec 27: Closing (prototype)</title>
+      <description>Closing the December 27 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</description>
+      <itunes:summary>Closing the December 27 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</itunes:summary>
+      <itunes:author>Takaki Norikane</itunes:author>
+      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-0a5459f2-1712-43bd-9357-69f727e5c59f.mp3" length="437348" type="audio/mpeg"/>
+      <guid isPermaLink="false">c312658d-97b8-436e-a4b5-5d06d913c57a</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:10 +0000</pubDate>
+      <itunes:duration>26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Dec 26: Welcome (prototype)</title>
-      <description>Welcome to the December 26 prototype of Classical Birthdays: Tapiola at 100, Norma, and three birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</description>
-      <itunes:summary>Welcome to the December 26 prototype of Classical Birthdays: Tapiola at 100, Norma, and three birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</itunes:summary>
+      <description>Welcome to the December 26 prototype of Classical Birthdays: Tapiola at 100, Norma, and three birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</description>
+      <itunes:summary>Welcome to the December 26 prototype of Classical Birthdays: Tapiola at 100, Norma, and three birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-d4f86c98-bff7-44d9-b57b-25d394853822.mp3" length="542180" type="audio/mpeg"/>
       <guid isPermaLink="false">1ed2f4af-292b-4ede-b7d2-bff974bd25b0</guid>
@@ -29,8 +392,8 @@
     </item>
     <item>
       <title>Dec 26: Sibelius&#x27;s Tapiola (1926)</title>
-      <description>Sibelius&#x27;s Tapiola, first performed in New York on December 26, 1926, one hundred years ago; his last major work. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</description>
-      <itunes:summary>Sibelius&#x27;s Tapiola, first performed in New York on December 26, 1926, one hundred years ago; his last major work. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</itunes:summary>
+      <description>Sibelius&#x27;s Tapiola, first performed in New York on December 26, 1926, one hundred years ago; his last major work. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</description>
+      <itunes:summary>Sibelius&#x27;s Tapiola, first performed in New York on December 26, 1926, one hundred years ago; his last major work. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-01560c2b-3370-485d-bd0a-d10efad09b7a.mp3" length="700772" type="audio/mpeg"/>
       <guid isPermaLink="false">95e79c67-4dc8-4bf0-886b-bb9a78916b63</guid>
@@ -40,8 +403,8 @@
     </item>
     <item>
       <title>Dec 26: Bellini&#x27;s Norma (1831)</title>
-      <description>Bellini&#x27;s Norma opened at La Scala on December 26, 1831; the composer called the first night a fiasco. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</description>
-      <itunes:summary>Bellini&#x27;s Norma opened at La Scala on December 26, 1831; the composer called the first night a fiasco. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</itunes:summary>
+      <description>Bellini&#x27;s Norma opened at La Scala on December 26, 1831; the composer called the first night a fiasco. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</description>
+      <itunes:summary>Bellini&#x27;s Norma opened at La Scala on December 26, 1831; the composer called the first night a fiasco. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-29b874fe-08ae-4246-921a-d14071a9cc5a.mp3" length="736868" type="audio/mpeg"/>
       <guid isPermaLink="false">0926609e-d3e7-4f8c-ad22-7c21762a8c11</guid>
@@ -51,8 +414,8 @@
     </item>
     <item>
       <title>Dec 26: Earle Brown (born 1926)</title>
-      <description>Earle Brown, born December 26, 1926, one hundred years ago; December 1952, a score with no notes in it. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</description>
-      <itunes:summary>Earle Brown, born December 26, 1926, one hundred years ago; December 1952, a score with no notes in it. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</itunes:summary>
+      <description>Earle Brown, born December 26, 1926, one hundred years ago; December 1952, a score with no notes in it. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</description>
+      <itunes:summary>Earle Brown, born December 26, 1926, one hundred years ago; December 1952, a score with no notes in it. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-c37f84b3-4411-4631-8fb6-5bab65a9eb52.mp3" length="697700" type="audio/mpeg"/>
       <guid isPermaLink="false">80127762-716f-428c-a6c9-492beae479ea</guid>
@@ -62,8 +425,8 @@
     </item>
     <item>
       <title>Dec 26: Johann Georg Pisendel (born 1687)</title>
-      <description>Johann Georg Pisendel, born December 26, 1687, Dresden concertmaster who studied with Vivaldi. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</description>
-      <itunes:summary>Johann Georg Pisendel, born December 26, 1687, Dresden concertmaster who studied with Vivaldi. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</itunes:summary>
+      <description>Johann Georg Pisendel, born December 26, 1687, Dresden concertmaster who studied with Vivaldi. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</description>
+      <itunes:summary>Johann Georg Pisendel, born December 26, 1687, Dresden concertmaster who studied with Vivaldi. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-3d0a6a5d-96cf-4155-b050-58240409d9c2.mp3" length="701540" type="audio/mpeg"/>
       <guid isPermaLink="false">966e9cf0-0b86-4871-b0ce-44620d144f5e</guid>
@@ -73,8 +436,8 @@
     </item>
     <item>
       <title>Dec 26: Maurice Gendron (born 1920)</title>
-      <description>Maurice Gendron, born December 26, 1920 in Nice, the only cellist to record commercially with Casals as conductor. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</description>
-      <itunes:summary>Maurice Gendron, born December 26, 1920 in Nice, the only cellist to record commercially with Casals as conductor. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</itunes:summary>
+      <description>Maurice Gendron, born December 26, 1920 in Nice, the only cellist to record commercially with Casals as conductor. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</description>
+      <itunes:summary>Maurice Gendron, born December 26, 1920 in Nice, the only cellist to record commercially with Casals as conductor. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-d05c009f-da7f-494f-a6f7-56f24191d797.mp3" length="644708" type="audio/mpeg"/>
       <guid isPermaLink="false">90f9a45e-36af-4da6-9d14-97841e6a3305</guid>
@@ -84,8 +447,8 @@
     </item>
     <item>
       <title>Dec 26: Closing (prototype)</title>
-      <description>Closing the December 26 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</description>
-      <itunes:summary>Closing the December 26 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0UBwtUXIIQ7T71QOV5SVl8</itunes:summary>
+      <description>Closing the December 26 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</description>
+      <itunes:summary>Closing the December 26 prototype. Classical Birthdays starts every morning from January 1, 2027. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4KiaeFCybHDLafXaO9AFNj</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-7ab042f3-b57c-41cf-860a-4f762eb33218.mp3" length="446180" type="audio/mpeg"/>
       <guid isPermaLink="false">4e00bb63-347b-4051-8c3b-b79e7b3e1509</guid>
