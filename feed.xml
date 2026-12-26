@@ -4,7 +4,7 @@
     <title>Classical Birthdays</title>
     <link>https://classicalbirthdays.substack.com/</link>
     <atom:link href="https://raw.githubusercontent.com/okumusashibiketours-alt/classical-birthdays-feed/main/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Every morning, a short programme: who was born on this day, who died, what premiered — a brief introduction, then the music itself. The daily FM show Takaki Norikane has wanted to make since his university days. Listen to each day's programme with the music itself — introductions and tracks alternating — in the playlist: https://open.spotify.com/playlist/6FhG7UxWzdnBwXz0RSjXfB</description>
+    <description>Classical Birthdays is made every morning by Takaki Norikane, a Japanese editor who digs up the day's musical birthdays — who was born, and what premiered — and introduces each story in Japanese-accented English before the music itself. It is the daily birthday-music FM show he has wanted to make since his university days. Listen to each day's programme in the playlist, introduction and track alternating, in order.</description>
     <language>en</language>
     <itunes:author>Takaki Norikane</itunes:author>
     <itunes:owner>
@@ -18,8 +18,8 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>Dec 31: Welcome (prototype)</title>
-      <description>Welcome to the December 31 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</description>
-      <itunes:summary>Welcome to the December 31 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</itunes:summary>
+      <description>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</description>
+      <itunes:summary>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0zg0ZkyRA3jYg9xinGBEQR</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-9c87a965-0805-4cfd-9d6d-33a3cfd6f48f.mp3" length="544868" type="audio/mpeg"/>
       <guid isPermaLink="false">005b595f-208d-4f9c-937b-6d1f192ee207</guid>
@@ -73,8 +73,8 @@
     </item>
     <item>
       <title>Dec 30: Welcome (prototype)</title>
-      <description>Welcome to the December 30 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/6eMkemVp00KGNPaTBi6cFm</description>
-      <itunes:summary>Welcome to the December 30 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/6eMkemVp00KGNPaTBi6cFm</itunes:summary>
+      <description>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/6eMkemVp00KGNPaTBi6cFm</description>
+      <itunes:summary>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/6eMkemVp00KGNPaTBi6cFm</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-8760df83-7d31-4eeb-ba7d-621eca6de85f.mp3" length="519140" type="audio/mpeg"/>
       <guid isPermaLink="false">fb97f55d-ae82-49a8-9682-2ca46f216fee</guid>
@@ -183,8 +183,8 @@
     </item>
     <item>
       <title>Dec 29: Welcome (prototype)</title>
-      <description>Welcome to the December 29 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</description>
-      <itunes:summary>Welcome to the December 29 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</itunes:summary>
+      <description>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</description>
+      <itunes:summary>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/77sVLxzz1KaIhioBeVCyXm</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-29f0ae0e-e88c-4f15-a3ff-9daf5c6424b2.mp3" length="535652" type="audio/mpeg"/>
       <guid isPermaLink="false">890b218a-b229-473b-9f6b-f298dd2fac13</guid>
@@ -249,8 +249,8 @@
     </item>
     <item>
       <title>Dec 28: Welcome (prototype)</title>
-      <description>Welcome to the December 28 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</description>
-      <itunes:summary>Welcome to the December 28 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</itunes:summary>
+      <description>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</description>
+      <itunes:summary>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/2vlj2wonUAxFTYm4fRlTk7</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-3ab4f0e8-60e6-434d-9487-96bcefc3fd0e.mp3" length="595940" type="audio/mpeg"/>
       <guid isPermaLink="false">778e89dd-c3e6-443e-ba31-91e6409022e1</guid>
@@ -326,8 +326,8 @@
     </item>
     <item>
       <title>Dec 27: Welcome (prototype)</title>
-      <description>Welcome to the December 27 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</description>
-      <itunes:summary>Welcome to the December 27 prototype of Classical Birthdays. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</itunes:summary>
+      <description>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</description>
+      <itunes:summary>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4qlyNwqBTjxTzjDPB201w0</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
       <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-4832d45b-b543-43c2-920e-3faf573595d3.mp3" length="555620" type="audio/mpeg"/>
       <guid isPermaLink="false">569dd922-6e96-4450-b8dd-c2a5b8b7e05a</guid>
