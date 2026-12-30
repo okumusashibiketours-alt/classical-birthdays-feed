@@ -21,10 +21,10 @@
       <description>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4cZmzzgOsZMQ8Xa3EDS9Od</description>
       <itunes:summary>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4cZmzzgOsZMQ8Xa3EDS9Od</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
-      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-7536da51-a5fb-45a6-b1b3-9f08b750dfd9.mp3" length="460388" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/okumusashibiketours-alt/classical-birthdays-feed/main/2027-01-01-01-welcome-jingle.mp3" length="630592" type="audio/mpeg"/>
       <guid isPermaLink="false">b36aab69-567c-4866-820d-031a1b8fe9bb</guid>
       <pubDate>Tue, 29 Dec 2026 22:43:37 +0000</pubDate>
-      <itunes:duration>27</itunes:duration>
+      <itunes:duration>31</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
@@ -98,10 +98,10 @@
       <description>Closing January 1. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4cZmzzgOsZMQ8Xa3EDS9Od</description>
       <itunes:summary>Closing January 1. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/4cZmzzgOsZMQ8Xa3EDS9Od</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
-      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-4a965d04-50ea-46e6-8134-09ff7571040e.mp3" length="438500" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/okumusashibiketours-alt/classical-birthdays-feed/main/2027-01-01-08-closing-jingle.mp3" length="892431" type="audio/mpeg"/>
       <guid isPermaLink="false">fb26a6dd-0bf2-4e82-9edd-3ee746fad804</guid>
       <pubDate>Tue, 29 Dec 2026 22:42:27 +0000</pubDate>
-      <itunes:duration>26</itunes:duration>
+      <itunes:duration>44</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
