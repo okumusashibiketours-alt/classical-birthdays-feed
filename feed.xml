@@ -21,10 +21,10 @@
       <description>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0erJ6OZUb5tizYSpERTMKs</description>
       <itunes:summary>Who was born on this day? Every morning, a Japanese editor digs up the day's musical birthdays — who was born, and what premiered — and introduces each story before the music itself. Please listen in order: introduction, then track. (On a phone, free Spotify shuffles — a computer or Premium plays in order.) Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0erJ6OZUb5tizYSpERTMKs</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
-      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-daf49a37-e85b-47c7-82b2-e53ee87a1e2e.mp3" length="469988" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/okumusashibiketours-alt/classical-birthdays-feed/main/2027-01-02-01-welcome-jingle.mp3" length="642285" type="audio/mpeg"/>
       <guid isPermaLink="false">d67b9e3f-9f86-493b-8bdb-5fe164bd1dc2</guid>
       <pubDate>Fri, 01 Jan 2027 01:36:44 +0000</pubDate>
-      <itunes:duration>28</itunes:duration>
+      <itunes:duration>32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
@@ -98,10 +98,10 @@
       <description>That is January 2: Wagner's Dutchman and five birthdays. Thank you for listening. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0erJ6OZUb5tizYSpERTMKs</description>
       <itunes:summary>That is January 2: Wagner's Dutchman and five birthdays. Thank you for listening. Hear the introduction and the music together in the playlist: https://open.spotify.com/playlist/0erJ6OZUb5tizYSpERTMKs</itunes:summary>
       <itunes:author>Takaki Norikane</itunes:author>
-      <enclosure url="https://muse.ai/podcasts/media/1413753268489999/f7c497f5-1a75-4a7e-99ce-b545a66ec1ef/ep-f598b491-1aa1-4278-8572-484ba83f54e9.mp3" length="382820" type="audio/mpeg"/>
+      <enclosure url="https://raw.githubusercontent.com/okumusashibiketours-alt/classical-birthdays-feed/main/2027-01-02-08-closing-jingle.mp3" length="822831" type="audio/mpeg"/>
       <guid isPermaLink="false">b3ee0cf9-2296-4a2f-b213-5876f5f17538</guid>
       <pubDate>Fri, 01 Jan 2027 01:35:34 +0000</pubDate>
-      <itunes:duration>22</itunes:duration>
+      <itunes:duration>41</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
